@@ -1,0 +1,15 @@
+PROFILE MAKEOVER — varshetha
+
+1. Sign in to GitHub as varshetha. Visit https://github.com/varshetha/varshetha.
+   If that repository does not exist, create a public repository named exactly varshetha at https://github.com/new and initialize it with a README.
+2. Download and extract this package. Clone the repository using Git:
+   git clone https://github.com/varshetha/varshetha.git
+3. Copy README.md, assets/, scripts/, and .github/workflows/profile-art.yml from the extracted package into the clone, preserving paths. Keep unrelated existing files and workflows. Ensure hidden .github is copied. If the profile already has a differently capitalized README, replace it rather than keeping two READMEs.
+4. From the cloned repository directory run:
+   git add -A
+   git commit -m "Redesign GitHub profile with synthwave artwork"
+   git push
+5. Open Actions > Update profile artwork > Run workflow on the default branch. If needed enable Actions and allow the workflow to write repository contents in Settings > Actions > General. The workflow publishes generated SVGs to a separate profile-art branch; use that branch only for generated art.
+6. After the first successful run, visit https://github.com/varshetha. The analytics and snake update daily.
+
+Notes: third-party badges, profile views, typing animation and skill icons depend on external services. GitHub contribution data may not include all private activity. Generated analytics and snake images will be missing until the first workflow succeeds. The workflow has not been run against this account. The live profile and project repository links could not be verified. Project descriptions are based on the supplied resume; add individual repository links once confirmed. Personal email and phone number are intentionally omitted for privacy. GitHub controls the surrounding page theme.
