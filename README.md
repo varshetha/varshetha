@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hands.jpg" width="100%" alt="Black and white digital artwork of two reaching hands" /></p>
+<p align="center"><img src="assets/hands.jpg" width="400" alt="Hands artwork" /></p>
 <h1 align="center">Hey there, I'm Varshetha 👋</h1>
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;pause=1000&amp;color=F08DCD&amp;center=true&amp;vCenter=true&amp;width=680&amp;lines=Software+Developer;Agentic+AI+%26+Multi-Agent+Systems;Enterprise+.NET+%26+Full-Stack+Engineering;Cloud-Native+Backend+%26+DevOps" alt="Software developer — agentic AI, enterprise .NET, full-stack and cloud engineering" /></p>
 <p align="center">
