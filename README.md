@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" width="100%" alt="Varshetha Manikandan — synthwave skyline" /></p>
+<p align="center"><img src="assets/hands.jpg" width="100%" alt="Black and white digital artwork of two reaching hands" /></p>
 <h1 align="center">Hey there, I'm Varshetha 👋</h1>
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;pause=1000&amp;color=F08DCD&amp;center=true&amp;vCenter=true&amp;width=680&amp;lines=Software+Developer;Agentic+AI+%26+Multi-Agent+Systems;Enterprise+.NET+%26+Full-Stack+Engineering;Cloud-Native+Backend+%26+DevOps" alt="Software developer — agentic AI, enterprise .NET, full-stack and cloud engineering" /></p>
 <p align="center">
@@ -8,6 +8,8 @@
 </p>
 
 ## 👩‍💻 About Me
+
+<img align="right" src="assets/powerpuff.jpg" width="230" alt="Buttercup working at her computer with coffee" />
 
 I'm a Software Developer with experience in enterprise .NET modernization, full-stack development, cloud-native backend services, and Agentic AI. Skilled in C#, Python, JavaScript, SQL, and AWS, I build AI-powered incident-response agents, integrate enterprise APIs, and optimize application performance, reliability, and accessibility.
 
@@ -47,7 +49,8 @@ I'm a Software Developer with experience in enterprise .NET modernization, full-
 <details>
 <summary>View complete technical skills</summary>
 
-| Area | Technologies || :-- | :-- |
+| Area | Technologies |
+| :-- | :-- |
 | AI & Agentic Systems | Amazon Bedrock, AgentCore, Strands Agents, Google ADK, LangChain, CrewAI, Multi-Agent Orchestration, LLM Evaluation |
 | Languages | C#, Python, TypeScript, JavaScript, SQL |
 | Full Stack | .NET 10, ASP.NET Core, MVC, Razor Pages, WCF, FastAPI, Django, Node.js, Express, React, REST APIs |
